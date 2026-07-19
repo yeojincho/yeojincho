@@ -21,7 +21,7 @@
 
 **Map & Visualization**
 
-<img src="https://img.shields.io/badge/Cesium-6CADDF?style=flat-square&logo=cesium&logoColor=white" alt="Cesium"/>  <img src="https://img.shields.io/badge/Resium-6CADDF?style=flat-square&amp;logo=cesium&amp;logoColor=white"  alt="Resium"/>
+<img src="https://img.shields.io/badge/Cesium-6CADDF?style=flat-square&logo=cesium&logoColor=white" alt="Cesium"/> <img src="https://img.shields.io/badge/Resium-6CADDF?style=flat-square&amp;logo=cesium&amp;logoColor=white"  alt="Resium"/>
  <img src="https://img.shields.io/badge/Chart.js-FF6384?style=flat-square&logo=chartdotjs&logoColor=white"/>
 
 
